@@ -5,6 +5,7 @@
 [![Localização](https://img.shields.io/badge/Rio%20de%20Janeiro-RJ-1f6feb?style=flat-square&logo=googlemaps&logoColor=white)](https://github.com/juniorjcf1)
 [![Formação](https://img.shields.io/badge/ADS%20UniAnchieta-M%C3%A9dia%209%2C0-2ea44f?style=flat-square)](https://github.com/juniorjcf1)
 [![Objetivo](https://img.shields.io/badge/Status-Buscando%20Est%C3%A1gio%20em%20TI-0969da?style=flat-square)](mailto:Junyor.jcf2@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-juliocesar1605-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliocesar1605/)
 [![Email](https://img.shields.io/badge/Email-Junyor.jcf2%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Junyor.jcf2@gmail.com)
 
 > 🎯 **Buscando primeira oportunidade de estágio** em **TI**, **Desenvolvimento**, **Dados / SQL** ou **Suporte com evolução para Sistemas** (presencial/híbrido no Rio de Janeiro ou remoto).
@@ -41,4 +42,5 @@ Tenho perfil organizado, comprometido e facilidade para aprender novas ferrament
 - **Idiomas:** Português (Nativo) • Inglês (Intermediário) • Espanhol (Básico)
 - **Localização:** Rio de Janeiro, RJ *(disponível para presencial, híbrido ou remoto)*
 - **Email:** [Junyor.jcf2@gmail.com](mailto:Junyor.jcf2@gmail.com)
+- **LinkedIn:** [linkedin.com/in/juliocesar1605](https://www.linkedin.com/in/juliocesar1605/)
 - **GitHub:** [github.com/juniorjcf1](https://github.com/juniorjcf1)
