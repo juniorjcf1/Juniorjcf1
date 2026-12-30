@@ -19,24 +19,6 @@ Tenho perfil organizado, comprometido e facilidade para aprender novas ferrament
 
 ---
 
-### 🛠️ Conhecimentos Técnicos
-
-| Área | Tecnologias e Competências |
-| :--- | :--- |
-| **Linguagens & Web** | Python (básico), JavaScript, HTML5, CSS3 |
-| **Banco de Dados** | SQL (básico), Modelagem de Dados (Relacional e Não Relacional) |
-| **Ferramentas & Práticas** | Git, GitHub, Metodologias Ágeis, Qualidade e Teste de Software |
-
-<p align="left">
-  <img alt="Python" title="Python" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img alt="JavaScript" title="JavaScript" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-  <img alt="HTML5" title="HTML5" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img alt="CSS3" title="CSS3" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img alt="Git" title="Git" width="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-</p>
-
----
-
 ### 🎓 Formação Acadêmica & Cursos
 
 **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** — Centro Universitário Padre Anchieta (UniAnchieta)
